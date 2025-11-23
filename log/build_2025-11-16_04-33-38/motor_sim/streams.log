@@ -1,0 +1,25 @@
+[3.835s] Invoking command in '/home/b6638948/Desktop/b6638948_ws/src/build/motor_sim': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/b6638948/Desktop/b6638948_ws/src/build/motor_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/b6638948/Desktop/b6638948_ws/src/build/motor_sim/build --no-deps symlink_data
+[4.552s] running develop
+[4.991s] running egg_info
+[4.993s] creating motor_sim.egg-info
+[5.034s] writing motor_sim.egg-info/PKG-INFO
+[5.036s] writing dependency_links to motor_sim.egg-info/dependency_links.txt
+[5.038s] writing entry points to motor_sim.egg-info/entry_points.txt
+[5.041s] writing requirements to motor_sim.egg-info/requires.txt
+[5.044s] writing top-level names to motor_sim.egg-info/top_level.txt
+[5.049s] writing manifest file 'motor_sim.egg-info/SOURCES.txt'
+[5.128s] reading manifest file 'motor_sim.egg-info/SOURCES.txt'
+[5.132s] writing manifest file 'motor_sim.egg-info/SOURCES.txt'
+[5.177s] running build_ext
+[5.182s] Creating /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/lib/python3.12/site-packages/motor-sim.egg-link (link to .)
+[5.182s] Installing encoder_read script to /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/lib/motor_sim
+[5.183s] Installing velocity_cal script to /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/lib/motor_sim
+[5.183s] 
+[5.183s] Installed /home/b6638948/Desktop/b6638948_ws/src/build/motor_sim
+[5.183s] running symlink_data
+[5.183s] creating /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/share/ament_index
+[5.183s] creating /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/share/ament_index/resource_index
+[5.184s] creating /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/share/ament_index/resource_index/packages
+[5.184s] symbolically linking /home/b6638948/Desktop/b6638948_ws/src/build/motor_sim/resource/motor_sim -> /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/share/ament_index/resource_index/packages
+[5.184s] symbolically linking /home/b6638948/Desktop/b6638948_ws/src/build/motor_sim/package.xml -> /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/share/motor_sim
+[5.332s] Invoked command in '/home/b6638948/Desktop/b6638948_ws/src/build/motor_sim' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/b6638948/Desktop/b6638948_ws/src/build/motor_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/b6638948/Desktop/b6638948_ws/src/build/motor_sim/build --no-deps symlink_data

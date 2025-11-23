@@ -1,0 +1,27 @@
+[3.879s] Invoking command in '/home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub/build --no-deps symlink_data
+[4.604s] running develop
+[5.096s] running egg_info
+[5.098s] creating b6638948_pubsub.egg-info
+[5.137s] writing b6638948_pubsub.egg-info/PKG-INFO
+[5.141s] writing dependency_links to b6638948_pubsub.egg-info/dependency_links.txt
+[5.141s] writing entry points to b6638948_pubsub.egg-info/entry_points.txt
+[5.142s] writing requirements to b6638948_pubsub.egg-info/requires.txt
+[5.143s] writing top-level names to b6638948_pubsub.egg-info/top_level.txt
+[5.144s] writing manifest file 'b6638948_pubsub.egg-info/SOURCES.txt'
+[5.217s] reading manifest file 'b6638948_pubsub.egg-info/SOURCES.txt'
+[5.223s] writing manifest file 'b6638948_pubsub.egg-info/SOURCES.txt'
+[5.262s] running build_ext
+[5.262s] Creating /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/lib/python3.12/site-packages/b6638948-pubsub.egg-link (link to .)
+[5.264s] Installing b6638948_listener script to /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/lib/b6638948_pubsub
+[5.270s] Installing b6638948_talker script to /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/lib/b6638948_pubsub
+[5.273s] 
+[5.273s] Installed /home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub
+[5.273s] running symlink_data
+[5.275s] creating /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/ament_index
+[5.277s] creating /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/ament_index/resource_index
+[5.279s] creating /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/ament_index/resource_index/packages
+[5.281s] symbolically linking /home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub/resource/b6638948_pubsub -> /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/ament_index/resource_index/packages
+[5.290s] symbolically linking /home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub/package.xml -> /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/b6638948_pubsub
+[5.291s] creating /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/b6638948_pubsub/launch
+[5.291s] symbolically linking /home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub/launch/talk_listen_launch.py -> /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/b6638948_pubsub/launch
+[5.472s] Invoked command in '/home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub/build --no-deps symlink_data

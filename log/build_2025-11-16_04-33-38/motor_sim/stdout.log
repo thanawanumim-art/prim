@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating motor_sim.egg-info
+writing motor_sim.egg-info/PKG-INFO
+writing dependency_links to motor_sim.egg-info/dependency_links.txt
+writing entry points to motor_sim.egg-info/entry_points.txt
+writing requirements to motor_sim.egg-info/requires.txt
+writing top-level names to motor_sim.egg-info/top_level.txt
+writing manifest file 'motor_sim.egg-info/SOURCES.txt'
+reading manifest file 'motor_sim.egg-info/SOURCES.txt'
+writing manifest file 'motor_sim.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/lib/python3.12/site-packages/motor-sim.egg-link (link to .)
+Installing encoder_read script to /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/lib/motor_sim
+Installing velocity_cal script to /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/lib/motor_sim
+
+Installed /home/b6638948/Desktop/b6638948_ws/src/build/motor_sim
+running symlink_data
+creating /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/share/ament_index
+creating /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/share/ament_index/resource_index
+creating /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/share/ament_index/resource_index/packages
+symbolically linking /home/b6638948/Desktop/b6638948_ws/src/build/motor_sim/resource/motor_sim -> /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/share/ament_index/resource_index/packages
+symbolically linking /home/b6638948/Desktop/b6638948_ws/src/build/motor_sim/package.xml -> /home/b6638948/Desktop/b6638948_ws/src/install/motor_sim/share/motor_sim

@@ -1,0 +1,25 @@
+running develop
+running egg_info
+creating b6638948_pubsub.egg-info
+writing b6638948_pubsub.egg-info/PKG-INFO
+writing dependency_links to b6638948_pubsub.egg-info/dependency_links.txt
+writing entry points to b6638948_pubsub.egg-info/entry_points.txt
+writing requirements to b6638948_pubsub.egg-info/requires.txt
+writing top-level names to b6638948_pubsub.egg-info/top_level.txt
+writing manifest file 'b6638948_pubsub.egg-info/SOURCES.txt'
+reading manifest file 'b6638948_pubsub.egg-info/SOURCES.txt'
+writing manifest file 'b6638948_pubsub.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/lib/python3.12/site-packages/b6638948-pubsub.egg-link (link to .)
+Installing b6638948_listener script to /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/lib/b6638948_pubsub
+Installing b6638948_talker script to /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/lib/b6638948_pubsub
+
+Installed /home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub
+running symlink_data
+creating /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/ament_index
+creating /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/ament_index/resource_index
+creating /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/ament_index/resource_index/packages
+symbolically linking /home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub/resource/b6638948_pubsub -> /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/ament_index/resource_index/packages
+symbolically linking /home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub/package.xml -> /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/b6638948_pubsub
+creating /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/b6638948_pubsub/launch
+symbolically linking /home/b6638948/Desktop/b6638948_ws/src/build/b6638948_pubsub/launch/talk_listen_launch.py -> /home/b6638948/Desktop/b6638948_ws/src/install/b6638948_pubsub/share/b6638948_pubsub/launch
